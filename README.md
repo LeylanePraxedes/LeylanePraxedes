@@ -1,15 +1,23 @@
-# Hi, I'm Leylane 
+# Hi, I'm Leylane
 
-Aspiring Developer focused on Python and Web Development.
+ Computer Systems Analysis and Development student  
+ Currently learning HTML, CSS, Python and programming logic  
+ Looking for my first opportunity in tech  
 
-## Skills
-- Python
+## About me
+I'm building my foundation in web development and programming, focusing on learning through practical projects.
+
+## Technologies I'm learning
 - HTML
 - CSS
+- Python
 - Programming Logic
 
+## Goal
+To get an internship in tech and grow as a developer by building real-world projects.
+
 ## Projects
-Check out my repositories to see what I’ve been working on.
+More projects coming soon
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/leylane-praxedes/
